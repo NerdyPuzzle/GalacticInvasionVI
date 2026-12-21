@@ -16,7 +16,7 @@ Press `/` during live gameplay — no camera cutscenes — to summon a full 3D D
 - Press **`/`** again mid-sequence to cancel and restore normal state cleanly.
 
 ## Requirements
-- GTA 6 (Series X `1.0.2.1`) running on a PC compatibility layer / fork with **ViceHook** (`ViceHook.dll`) enabled (e.g. VIctory Bogdy, LMB, Vodka, or other compatible forks).
+- GTA 6 (`1.0.2.1`) running on a PC compatibility layer / fork with **ViceHook** (`ViceHook.dll`) enabled (e.g. VIctory Bogdy, LMB, Vodka, or other compatible forks).
 
 ## Installation
 1. Download this repository (or grab `mods/death-star.asi` and the `mods/death-star/` folder).
